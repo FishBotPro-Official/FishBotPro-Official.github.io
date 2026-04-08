@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FishBotPro - AI Metin2 Bot</title>
+    <style>
+        :root {
+            --bg-color: #080b10;
+            --panel-bg: #10151d;
+            --cyan: #00f0ff;
+            --pink: #ff3b6b;
+            --text-main: #e8eef7;
+            --text-muted: #8ea3bb;
+        }
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        header {
+            text-align: center;
+            padding: 50px 0;
+            border-bottom: 1px solid var(--cyan);
+        }
+        h1 {
+            color: var(--cyan);
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        h2 { color: var(--cyan); margin-top: 40px; border-bottom: 1px solid #1b2431; padding-bottom: 10px;}
+        h3 { color: #fff; }
+        .disclaimer {
+            background-color: #1a1515;
+            border-left: 4px solid var(--pink);
+            padding: 15px;
+            margin: 30px 0;
+            font-size: 0.9em;
+            color: #d1d1d1;
+        }
+        .feature-box {
+            background-color: var(--panel-bg);
+            border: 1px solid #1b2431;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+        .feature-box strong { color: var(--cyan); }
+        .media-placeholder {
+            background-color: #05080d;
+            border: 1px dashed var(--text-muted);
+            text-align: center;
+            padding: 60px 20px;
+            color: var(--text-muted);
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+        .buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            margin-top: 50px;
+            flex-wrap: wrap;
+        }
+        a.btn {
+            text-decoration: none;
+            padding: 15px 30px;
+            font-size: 1.2em;
+            font-weight: bold;
+            border-radius: 3px;
+            transition: 0.3s;
+            text-transform: uppercase;
+            text-align: center;
+        }
+        a.btn-buy { background-color: var(--pink); color: #fff; }
+        a.btn-buy:hover { background-color: #ff5c84; box-shadow: 0 0 15px var(--pink); }
+        a.btn-download { background-color: var(--cyan); color: #080b10; }
+        a.btn-download:hover { background-color: #32d8ff; box-shadow: 0 0 15px var(--cyan); }
+        footer {
+            text-align: center;
+            margin-top: 60px;
+            padding-top: 20px;
+            border-top: 1px solid #1b2431;
+            color: var(--text-muted);
+            font-size: 0.8em;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>FishBotPro v1.1</h1>
+        <p>Nowy Wymiar Detekcji AI. Hybrydowy system wędkowania oparty na sieciach neuronowych (YOLO) i OpenCV.</p>
+    </header>
+
+    <div class="media-placeholder">
+        [ TUTAJ W PRZYSZŁOŚCI DODASZ SWÓJ FILM / GIF Z BOTA ]
+    </div>
+
+    <div class="disclaimer">
+        <strong>Projekt Edukacyjny:</strong> FishBotPro to oprogramowanie stworzone wyłącznie w celach edukacyjnych i badawczych. Projekt ma na celu demonstrację możliwości uczenia maszynowego (sieci YOLO), analizy obrazu na żywo (OpenCV) oraz automatyzacji w środowisku Windows. Używasz tego oprogramowania na własne ryzyko.
+    </div>
+
+    <h2>🔥 Co potrafi FishBotPro? (Hybrid Sniper)</h2>
+    <div class="feature-box">
+        <p><strong>🧠 Hybrydowa Inteligencja:</strong> Płynne przejścia między analizą sztucznej inteligencji (95% skuteczności w omijaniu cyferek na ikonach), a pancernym, pikselowym skanowaniem OpenCV.</p>
+        <p><strong>🛡️ System Anty-Cheat i Ochrona GM:</strong> Bot potrafi symulować "ludzkie pomyłki" z ustaloną częstotliwością, a moduł detekcji kopert z wiadomościami prywatnymi wyśle Ci powiadomienie ze zrzutem ekranu prosto na Twój telefon (przez Discord Webhook).</p>
+        <p><strong>♻️ Auto-Czyszczenie Ekwipunku:</strong> Inteligentne rozpoznawanie i wyrzucanie farb, wybielaczy oraz własnych śmieci zdefiniowanych przez użytkownika.</p>
+        <p><strong>⚡ Tryb "Tylko Łowienie" (Lite):</strong> Opcja dla minimalistów – wyłącz obsługę ekwipunku i skup pełną moc procesora wyłącznie na perfekcyjnym łowieniu.</p>
+    </div>
+
+    <h2>🖥️ Konfiguracja Ekranu – Ważna Wskazówka</h2>
+    <p>Model Sztucznej Inteligencji był trenowany w najbardziej optymalnych warunkach. Aby bot od pierwszego uruchomienia bezbłędnie zakładał robaki i pozwolenia, <strong>zalecamy ustawienie okna gry w rozdzielczości 1920x1080 (Full HD).</strong></p>
+    <p>Grasz na 1440p, 4K lub używasz skalowania Windows? Żaden problem! Oddaliśmy w Twoje ręce wbudowany w bota <strong>Kreator Obrazków (PNG)</strong>. Za pomocą jednego przycisku w menu możesz samodzielnie "wyciąć" robaki czy kopertę prosto ze swojego ekranu. Bot natychmiast zaadaptuje się do Twojej unikalnej rozdzielczości!</p>
+
+    <h2>⚙️ Konfiguracja Bota w 3 Krokach</h2>
+    <ol>
+        <li><strong>Wyznacz Strefy:</strong> Użyj wbudowanego narzędzia z celownikiem, aby zaznaczyć na ekranie dymek, ekwipunek oraz sloty na pasku.</li>
+        <li><strong>Dostosuj Czułość AI:</strong> W zakładce "Konfiguracja" ustaw procentową pewność detekcji. Jeśli na ekranie dzieje się dużo, bot inteligentnie odfiltruje szum.</li>
+        <li><strong>Spersonalizuj Czasy:</strong> Ustaw własne, losowe opóźnienia i ludzki refleks. Kliknij "Zapisz", a bot zapamięta Twoje ustawienia w ukrytym folderze systemowym.</li>
+    </ol>
+
+    <div class="media-placeholder">
+        [ TUTAJ W PRZYSZŁOŚCI DODASZ SCREENY Z BOTA (DASHBOARD / KONFIGURACJA) ]
+    </div>
+
+    <h2>💎 Pełny Dostęp i Automatyczny Patcher</h2>
+    <p>Razem z kluczem licencyjnym otrzymujesz nasz autorski <strong>FishBotPro Aktualizator (Patcher)</strong>. Dzięki niemu nigdy nie musisz ręcznie instalować nowości. Gdy tylko wydamy ulepszony model AI, dodamy nowe funkcje lub poprawimy błędy, Patcher w ułamek sekundy pobierze je bezpiecznie w tle. Kupując teraz, masz zagwarantowany dostęp do wszystkich przyszłych aktualizacji!</p>
+
+    <div class="buttons">
+        <!-- ZAMIEŃ "#" NA LINK DO TWOJEGO SKLEPU SELLIX LUB DISCORDA -->
+        <a href="#" class="btn btn-buy">🛒 Kup Dostęp (Klucz)</a>
+        
+        <!-- ZAMIEŃ "#" NA BEZPOŚREDNI LINK DO POBRANIA PATCHERA Z TWOJEGO GITHUBA -->
+        <a href="#" class="btn btn-download">⬇️ Pobierz Patcher</a>
+    </div>
+
+    <footer>
+        FishBotPro © 2026. Wszelkie prawa zastrzeżone.<br>Strona stworzona wyłącznie w celach informacyjnych.
+    </footer>
+</div>
+
+</body>
+</html>
